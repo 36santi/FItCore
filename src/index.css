@@ -1,0 +1,78 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+:root {
+  --primary: 347 77% 36%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 240 4% 14%;
+  --secondary-foreground: 0 0% 98%;
+  --background: 0 0% 0%;
+  --foreground: 0 0% 98%;
+  --card: 240 4% 9%;
+  --card-foreground: 0 0% 98%;
+  --popover: 240 4% 9%;
+  --popover-foreground: 0 0% 98%;
+  --muted: 240 4% 14%;
+  --muted-foreground: 240 4% 65%;
+  --accent: 240 4% 14%;
+  --accent-foreground: 0 0% 98%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 98%;
+  --border: 240 4% 14%;
+  --input: 240 4% 14%;
+  --ring: 347 77% 46%;
+  --radius: 0.5rem;
+}
+
+* {
+  border-color: hsl(var(--border));
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+  min-height: 100vh;
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, hsl(var(--primary)), #ffffff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.card-hover {
+  transition: all 0.3s ease-in-out;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(138, 28, 47, 0.2);
+  border-color: hsl(var(--primary) / 0.5);
+}
+
+.progress-bar {
+  background-color: hsl(var(--primary));
+  border-radius: 9999px;
+  height: 8px;
+  transition: width 0.5s ease;
+}
+
+.step-indicator {
+  transition: all 0.3s ease-in-out;
+}
+
+.step-indicator.active {
+  background-color: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+  transform: scale(1.1);
+}
+
+.step-indicator.completed {
+  background-color: hsl(var(--secondary));
+  color: hsl(var(--primary));
+}
